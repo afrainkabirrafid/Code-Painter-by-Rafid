@@ -615,6 +615,7 @@
   html.phboot body::before { content: "CODE PAINTER BY RAFID"; position: fixed; inset: 0; z-index: 99; display: grid; place-items: center; font: 800 15px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; letter-spacing: .28em; color: var(--text); animation: phboot 1.2s ease-in-out infinite alternate; }
   @keyframes phboot { from { opacity: .35; } to { opacity: 1; } }
 </style>
+<!-- rafid-build-2026-12-20-mobile-duo -->
 </head>
 <body data-ui="dark" data-layout="landscape">
 <script>/* a phone: keep the page covered until its phone layout is built (the script that builds it is at the end of this big file, so on a slow connection the computer layout showed first). The test is the phone layout's own. */(function(){try{var q=new URLSearchParams(location.search),c=matchMedia('(pointer: coarse)').matches,sw=Math.min(screen.width,screen.height),sh=Math.max(screen.width,screen.height);if(q.has('phone')||(!q.has('desktop')&&(matchMedia('(max-width: 760px), (max-height: 500px) and (pointer: coarse)').matches||(c&&sw<=600&&sh<=1000))))document.documentElement.classList.add('phboot');}catch(e){}})();</script>
